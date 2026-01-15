@@ -1,0 +1,7 @@
+{
+  "name": "LuxAura Hair Design",
+  "description": "A high-end, modern hair salon landing page featuring a deep-navy design system, interactive UI components, and an AI-powered hair consultation tool.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
